@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "QyYKDYtc/VX7GvsLC4RKftAOII1Yz1H/89dcMKIqjCI=",
+  "Source": "LexAgent.Api",
+  "BasePath": "_content/LexAgent.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

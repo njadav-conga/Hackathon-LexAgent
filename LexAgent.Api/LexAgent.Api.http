@@ -1,0 +1,28 @@
+@LexAgent.Api_HostAddress = http://localhost:5140
+
+POST {{LexAgent.Api_HostAddress}}/api/research/run
+Content-Type: application/json
+Accept: application/json
+
+{
+	"clause_type": "Limitation of Liability",
+	"contract_type": "MSA",
+	"value_band": {
+		"min": 250000,
+		"max": 750000,
+		"currency": "USD"
+	},
+	"industry": "Technology - Professional Services",
+	"supplier": {
+		"name": "Acme Corp",
+		"duns": null,
+		"ticker": null,
+		"headquarters_country": "US",
+		"legal_entity_hints": [
+			"Acme Corporation Inc."
+		]
+	},
+	"recency_window_months": 36
+}
+
+###
